@@ -1,6 +1,6 @@
 # ⚡ OSCam CCcam Patches
 
-![OSCam CCcam Patches](banner.png)
+![OSCam CCcam Patches](cccamd-patch.png)
 
 **CCcam Integration • Smart Patch Updates • Source Verification**
 
