@@ -1,0 +1,16 @@
+c070d5352397272587be6bf4bc1089dd4e5bc037fb4e9200baa58fae381f074a  ./oscam-mirror.log
+8fab31f8ae530182cb7a065190eddbd9c0b1372d18c816394e8eb0b25a9e8929  ./speedy-emu-802.log
+06d87a9cd459efb15152ccdeea7780fb7a34f546a42452588d6c2722331a3720  ./speedy-emu-803.log
+bfdaaea79b2e0921803d9ba9b137cc1f055ebaefe645951a19be82a176659cae  ./speedy-fallback.log
+ebd798c6efeef85f09c3c4e1dde32205470aff1f20035c3900562c77c6ccd048  ./streamboard.log
+ad1e3d87d865cb4e4937d8ee1926faba028832e035110e62b40f7365495aa107  ./ZUSAMMENFASSUNG.tsv
+225564d04b33b8b36748e320a68a8d2e83e1c086a2a62565094bd9b916e6c117  ./oscam-mirror/quellstand.tsv
+f7ce8b2e8c01430f4ed6d45ee8fafcb708a978da019010db919d5c33e4e4f607  ./speedy-emu-802/quellstand.tsv
+d1409d0437b205a54f806435a2d2975a6facfeb5daa81d88da9dd9306a7bf564  ./speedy-emu-803/quellstand.tsv
+770348f69cb50566321750f0b5e5d297ab1a87a1eb7d0bbaa5cc7c46e1537761  ./speedy-fallback/quellstand.tsv
+e772ea13d0ad1defef10c506415eced518ec524d739db57b9c7b19d186cb3041  ./streamboard/quellstand.tsv
+0ec63955b1c11aa593cfdf47161891770c9dbef7b9ab9b331c8e8079390380e5  ./oscam-mirror/cccam-status.log
+1968cdb40ab89968a8027cd1903749281ff74d7a84f287cf193bd5ae77ee334c  ./speedy-emu-802/cccam-status.log
+1cf200ec76f1907593b9602a2072fcfffc79b3f0e213c41b65ce32e33de7c2cb  ./speedy-emu-803/cccam-status.log
+0ec63955b1c11aa593cfdf47161891770c9dbef7b9ab9b331c8e8079390380e5  ./speedy-fallback/cccam-status.log
+0ec63955b1c11aa593cfdf47161891770c9dbef7b9ab9b331c8e8079390380e5  ./streamboard/cccam-status.log

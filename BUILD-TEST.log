@@ -1,0 +1,10 @@
+Variant: OSCam-EMU Git
+Commit: c9948cbfe0bbd4ad3db2a36c3ae125ec5ecdb0f0
+Version: 2.26.12-12049
+Revision: 12049
+Patch compatibility check passed.
+Build passed: standard
+Build passed: aio
+Build passed: ssl
+Patched source: /tmp/cccam-live-fix.S0HG8xnx/applied/source
+Backup: /tmp/cccam-live-fix.S0HG8xnx/applied/.cccam-manager/original.tar
